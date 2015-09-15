@@ -1,0 +1,28 @@
+Welcome to the Pages-Wordpress wiki!
+List category posts  вывод записей
+https://wordpress.org/plugins/list-category-posts/other_notes/
+
+Responsive Gallery With Lightbox – для сотрудников
+
+Unite Gallery Lite – набор слайдеров и галерей
+https://wordpress.org/plugins/unite-gallery-lite/screenshots/
+
+Contact Form 7 формы
+http://kukshinov.name/2011/07/04/kak-nastroit-razmeryi-poley-contact-form-7/
+http://contactform7.com/text-fields/
+
+table press таблицы
+
+Breadcrumb-NavXT — плагин добавит на ваш сайт навигацию в виде хлебных крошек
+Exec-PHP позволяет использовать код PHP в тексте записей, страниц, виджетов
+Advanced Code Editor — добавит редактор для окна редактирования файлов
+CategoryTinymce — добавляем визуальный редактор для окна Описания рубрик
+TaxonomyTinymce — добавляем визуальный редактор для окна Описания таксономий
+TinyMCE Advanced — расширит визуальный редактор
+Glass — лупа для просмотра изображений
+Advanced Random Posts Widget — покажет в боковой колонке любые записи
+Custom Post Template — добавит возможность переключения записи на разные шаблоны оформления
+
+Russian Date — плагин преобразует написание даты в общепринятом у нас формате
+RusToLat — плагин автоматически заменит русские буквы в URL на латиницу (транслитерация). Полезно для СЕО.
+Remove Parents — плагин автоматически удалит из URL ссылку на category.
